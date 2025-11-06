@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docker Website 🌊</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #00b4db, #0083b0);
+      color: white;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      padding: 50px 0;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    h1 {
+      font-size: 3em;
+      letter-spacing: 2px;
+    }
+
+    p {
+      font-size: 1.2em;
+    }
+
+    button {
+      background-color: #fff;
+      color: #0083b0;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #0083b0;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 0.9em;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .animated {
+      transition: transform 0.5s ease;
+    }
+
+    .animated.grow {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Docker Website 🚀</h1>
+    <p>This static site runs inside an Nginx container using Docker!</p>
+    <button id="clickBtn">Click Me!</button>
+  </header>
+
+  <main>
+    <h2>Why Docker?</h2>
+    <p>Docker helps developers ship and run applications consistently across environments.</p>
+    <p>It’s fast, lightweight, and super easy to use.</p>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ using HTML, CSS, JS, and Docker</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('clickBtn');
+    const header = document.querySelector('header');
+    btn.addEventListener('click', () => {
+      header.classList.toggle('animated');
+      header.classList.toggle('grow');
+      btn.innerText = btn.innerText === 'Click Me!' ? 'Clicked!' : 'Click Me!';
+    });
+  </script>
+</body>
+</html>
